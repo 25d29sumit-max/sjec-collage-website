@@ -1,2 +1,2 @@
 # sjec-collage-website
-authour sumit
+Author sumit
